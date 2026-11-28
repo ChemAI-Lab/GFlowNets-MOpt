@@ -1,4 +1,6 @@
-# Discrete Flow-Based Generative Models for Measurement Optimization in Quantum Computing [![arXiv](https://img.shields.io/badge/arXiv-2509.15486-b31b1b.svg)](https://arxiv.org/abs/2509.15486)
+# Discrete Flow-Based Generative Models for Measurement Optimization in Quantum Computing
+
+[![DOI](https://img.shields.io/badge/DOI-10.1039%2Fd6dd00430j-blue.svg)](https://doi.org/10.1039/d6dd00430j) [![arXiv](https://img.shields.io/badge/arXiv-2509.15486-b31b1b.svg)](https://arxiv.org/abs/2509.15486)
 
 The purpose of this code is to generate groupings of molecular Hamiltonians for their implementation in Quantum Computers based on the number of measurements required to reach an accuracy $\varepsilon$ and the number of groups through a Generative Flow Networks (GFlowNets) based sampling.
 GFlowNet generates different samples where the probability of reaching a final state in the trajectory is proportional to its reward.
@@ -222,17 +224,22 @@ Configuration headings are written as **`n_hid_units / update_freq`**
 
 ## Bibtex
 
-When using this repository or the methods herein, please cite:
+When using this repository or the methods herein, please cite the published article in *Digital Discovery*:
 
 ```latex
-@misc{gflownets_mopt_2025,
-      title={Discrete Flow-Based Generative Models for Measurement Optimization in Quantum Computing}, 
-      author={Isaac L. Huidobro-Meezs and Jun Dai and Rodrigo A. Vargas-Hernández},
-      year={2025},
-      eprint={2509.15486},
-      archivePrefix={arXiv},
-      primaryClass={quant-ph},
-      url={https://arxiv.org/abs/2509.15486}, 
+@article{10.1039/d6dd00430j,
+    author = {Huidobro-Meezs, Isaac L. and Dai, Jun and Vargas-Hernández, Rodrigo A.},
+    title = {Discrete flow-based generative models for measurement optimization in quantum computing},
+    journal = {Digital Discovery},
+    volume = {5},
+    number = {11},
+    pages = {5078--5096},
+    year = {2026},
+    month = {11},
+    issn = {2635-098X},
+    doi = {10.1039/d6dd00430j},
+    url = {https://doi.org/10.1039/d6dd00430j},
+    eprint = {https://pubs.rsc.org/dd/article-pdf/5/11/5078/14865258/d6dd00430j.pdf},
 }
 ```
 and
